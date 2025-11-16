@@ -1,0 +1,7 @@
+[project]
+name = "bfs"
+version = "0.1.0"
+description = "Breadth-First Search (BFS) in Python"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
